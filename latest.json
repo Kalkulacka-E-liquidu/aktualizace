@@ -1,0 +1,28 @@
+{
+  "app": "KalkulackaELiquidu",
+  "version": "2.7",
+  "date": "2026-12-10",
+  "min_version": "2.7",
+  "notes": {
+    "cs": "• Jedna společná verze 2.7 pro EXE, PORTABLE i WEB\n• Online aktualizace programu s kontrolou balíčku\n• Velikost lahvičky v kalkulačce a tlačítko Naplnit lahvičku; receptura si velikost pamatuje\n• Cena za 1 ml v historii várek, v recepturách a v kalendáři\n• Tlačítko Namíchat znovu v historii várek\n• Nový tmavý výběr týdne, měsíce a roku s čísly kalendářních týdnů\n• Program si pamatuje jazyk, měnu a rozpracovanou kalkulačku\n• Nákup surovin i ve webové verzi a stejné výpočty na všech zařízeních\n• Delší přihlášení, ochrana proti opakovaným pokusům a hlášky serveru v šesti jazycích",
+    "en": "• One shared version 2.7 for EXE, PORTABLE and WEB\n• Online program updates with package verification\n• Bottle size in the calculator and a Fill the bottle button; recipes remember the size\n• Price per 1 ml in batch history, recipes and the calendar\n• Mix again button in batch history\n• New dark week, month and year picker with calendar week numbers\n• The program remembers the language, currency and the unfinished calculation\n• Purchases in the web version too and the same calculations on all devices\n• Longer sign-in, protection against repeated attempts and server messages in six languages",
+    "de": "• Eine gemeinsame Version 2.7 für EXE, PORTABLE und WEB\n• Online-Programmupdates mit Paketprüfung\n• Flaschengröße im Rechner und Schaltfläche „Flasche füllen“; Rezepte merken sich die Größe\n• Preis pro 1 ml im Mischungsverlauf, in Rezepten und im Kalender\n• Schaltfläche „Erneut mischen“ im Mischungsverlauf\n• Neue dunkle Auswahl von Woche, Monat und Jahr mit Kalenderwochen\n• Das Programm merkt sich Sprache, Währung und die unvollständige Berechnung\n• Einkäufe auch in der Webversion und gleiche Berechnungen auf allen Geräten\n• Längere Anmeldung, Schutz vor wiederholten Versuchen und Servermeldungen in sechs Sprachen",
+    "fr": "• Une version commune 2.7 pour EXE, PORTABLE et WEB\n• Mises à jour en ligne du programme avec vérification du paquet\n• Taille du flacon dans le calculateur et bouton Remplir le flacon ; les recettes mémorisent la taille\n• Prix pour 1 ml dans l’historique des lots, les recettes et le calendrier\n• Bouton Mélanger à nouveau dans l’historique des lots\n• Nouveau sélecteur sombre de semaine, mois et année avec numéros de semaine\n• Le programme mémorise la langue, la devise et le calcul en cours\n• Achats aussi dans la version web et mêmes calculs sur tous les appareils\n• Connexion plus longue, protection contre les tentatives répétées et messages du serveur en six langues",
+    "pl": "• Jedna wspólna wersja 2.7 dla EXE, PORTABLE i WEB\n• Aktualizacje programu online z kontrolą pakietu\n• Wielkość butelki w kalkulatorze i przycisk Napełnij butelkę; receptura pamięta wielkość\n• Cena za 1 ml w historii partii, w recepturach i w kalendarzu\n• Przycisk Wymieszaj ponownie w historii partii\n• Nowy ciemny wybór tygodnia, miesiąca i roku z numerami tygodni\n• Program pamięta język, walutę i rozpoczęte obliczenie\n• Zakupy również w wersji internetowej i te same obliczenia na wszystkich urządzeniach\n• Dłuższe logowanie, ochrona przed powtarzanymi próbami i komunikaty serwera w sześciu językach",
+    "es": "• Una versión común 2.7 para EXE, PORTABLE y WEB\n• Actualizaciones del programa en línea con verificación del paquete\n• Tamaño del frasco en la calculadora y botón Llenar el frasco; las recetas recuerdan el tamaño\n• Precio por 1 ml en el historial de lotes, las recetas y el calendario\n• Botón Mezclar de nuevo en el historial de lotes\n• Nuevo selector oscuro de semana, mes y año con números de semana\n• El programa recuerda el idioma, la moneda y el cálculo sin terminar\n• Compras también en la versión web y los mismos cálculos en todos los dispositivos\n• Sesión más larga, protección contra intentos repetidos y mensajes del servidor en seis idiomas"
+  },
+  "packages": {
+    "exe": {
+      "name": "KalkulackaELiquidu_2.7_WINDOWS.zip",
+      "size": 24578767,
+      "sha256": "182bc60dd0b65e26df64362e446c922c9bc6bb0764edaa707e8bb47b1a32629b",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7/KalkulackaELiquidu_2.7_WINDOWS.zip"
+    },
+    "portable": {
+      "name": "KalkulackaELiquidu_2.7_PORTABLE.zip",
+      "size": 24580811,
+      "sha256": "8bd9a53c69d3562b7e16fbc4aa8f5b7ce8e8bf639a2f8761717af7be9051aee5",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7/KalkulackaELiquidu_2.7_PORTABLE.zip"
+    }
+  }
+}
