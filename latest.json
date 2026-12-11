@@ -1,28 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.7",
-  "date": "2026-12-10",
+  "version": "2.7.1",
+  "date": "2026-12-11",
   "min_version": "2.7",
   "notes": {
-    "cs": "• Jedna společná verze 2.7 pro EXE, PORTABLE i WEB\n• Online aktualizace programu s kontrolou balíčku\n• Velikost lahvičky v kalkulačce a tlačítko Naplnit lahvičku; receptura si velikost pamatuje\n• Cena za 1 ml v historii várek, v recepturách a v kalendáři\n• Tlačítko Namíchat znovu v historii várek\n• Nový tmavý výběr týdne, měsíce a roku s čísly kalendářních týdnů\n• Program si pamatuje jazyk, měnu a rozpracovanou kalkulačku\n• Nákup surovin i ve webové verzi a stejné výpočty na všech zařízeních\n• Delší přihlášení, ochrana proti opakovaným pokusům a hlášky serveru v šesti jazycích",
-    "en": "• One shared version 2.7 for EXE, PORTABLE and WEB\n• Online program updates with package verification\n• Bottle size in the calculator and a Fill the bottle button; recipes remember the size\n• Price per 1 ml in batch history, recipes and the calendar\n• Mix again button in batch history\n• New dark week, month and year picker with calendar week numbers\n• The program remembers the language, currency and the unfinished calculation\n• Purchases in the web version too and the same calculations on all devices\n• Longer sign-in, protection against repeated attempts and server messages in six languages",
-    "de": "• Eine gemeinsame Version 2.7 für EXE, PORTABLE und WEB\n• Online-Programmupdates mit Paketprüfung\n• Flaschengröße im Rechner und Schaltfläche „Flasche füllen“; Rezepte merken sich die Größe\n• Preis pro 1 ml im Mischungsverlauf, in Rezepten und im Kalender\n• Schaltfläche „Erneut mischen“ im Mischungsverlauf\n• Neue dunkle Auswahl von Woche, Monat und Jahr mit Kalenderwochen\n• Das Programm merkt sich Sprache, Währung und die unvollständige Berechnung\n• Einkäufe auch in der Webversion und gleiche Berechnungen auf allen Geräten\n• Längere Anmeldung, Schutz vor wiederholten Versuchen und Servermeldungen in sechs Sprachen",
-    "fr": "• Une version commune 2.7 pour EXE, PORTABLE et WEB\n• Mises à jour en ligne du programme avec vérification du paquet\n• Taille du flacon dans le calculateur et bouton Remplir le flacon ; les recettes mémorisent la taille\n• Prix pour 1 ml dans l’historique des lots, les recettes et le calendrier\n• Bouton Mélanger à nouveau dans l’historique des lots\n• Nouveau sélecteur sombre de semaine, mois et année avec numéros de semaine\n• Le programme mémorise la langue, la devise et le calcul en cours\n• Achats aussi dans la version web et mêmes calculs sur tous les appareils\n• Connexion plus longue, protection contre les tentatives répétées et messages du serveur en six langues",
-    "pl": "• Jedna wspólna wersja 2.7 dla EXE, PORTABLE i WEB\n• Aktualizacje programu online z kontrolą pakietu\n• Wielkość butelki w kalkulatorze i przycisk Napełnij butelkę; receptura pamięta wielkość\n• Cena za 1 ml w historii partii, w recepturach i w kalendarzu\n• Przycisk Wymieszaj ponownie w historii partii\n• Nowy ciemny wybór tygodnia, miesiąca i roku z numerami tygodni\n• Program pamięta język, walutę i rozpoczęte obliczenie\n• Zakupy również w wersji internetowej i te same obliczenia na wszystkich urządzeniach\n• Dłuższe logowanie, ochrona przed powtarzanymi próbami i komunikaty serwera w sześciu językach",
-    "es": "• Una versión común 2.7 para EXE, PORTABLE y WEB\n• Actualizaciones del programa en línea con verificación del paquete\n• Tamaño del frasco en la calculadora y botón Llenar el frasco; las recetas recuerdan el tamaño\n• Precio por 1 ml en el historial de lotes, las recetas y el calendario\n• Botón Mezclar de nuevo en el historial de lotes\n• Nuevo selector oscuro de semana, mes y año con números de semana\n• El programa recuerda el idioma, la moneda y el cálculo sin terminar\n• Compras también en la versión web y los mismos cálculos en todos los dispositivos\n• Sesión más larga, protección contra intentos repetidos y mensajes del servidor en seis idiomas"
+    "cs": "• Ověření e-mailu přímo v aplikaci; EXE a PORTABLE se po ověření samy přihlásí\n• Aktuální kurzy měn ČNB a cena krabičky cigaret ve zvolené měně\n• Jazyk je společný pro celý účet na všech zařízeních\n• Záloha všech dat těsně před každou aktualizací\n• Nové logo, ikony O programu a Statistiky, štítek edice v přihlášení\n• Tlačítko Nápověda (F1), Kompletní návod a klávesové zkratky Ctrl+1 až Ctrl+7\n• Přehlednější kalkulačka, barevnější historie várek a kalendář s fajfkou\n• Obrázky předmíchané báze podle poměru VG/PG\n• Opravy zobrazení na iPhonu a Androidu",
+    "en": "• Email verification right in the app; EXE and PORTABLE sign in automatically once verified\n• Current CNB exchange rates and the cigarette pack price in the selected currency\n• The language is shared by the whole account on all devices\n• Backup of all data right before every update\n• New logo, About and Statistics icons, edition label on the sign-in screen\n• Help button (F1), complete manual and keyboard shortcuts Ctrl+1 to Ctrl+7\n• Clearer calculator, more colourful batch history and a calendar with check marks\n• Premixed base pictures according to the VG/PG ratio\n• Display fixes on iPhone and Android",
+    "de": "• E-Mail-Bestätigung direkt in der App; EXE und PORTABLE melden sich nach der Bestätigung selbst an\n• Aktuelle CNB-Wechselkurse und Preis der Zigarettenschachtel in der gewählten Währung\n• Die Sprache gilt für das ganze Konto auf allen Geräten\n• Sicherung aller Daten direkt vor jedem Update\n• Neues Logo, Symbole für „Über das Programm“ und Statistiken, Editionsangabe bei der Anmeldung\n• Hilfe-Schaltfläche (F1), vollständige Anleitung und Tastenkürzel Strg+1 bis Strg+7\n• Übersichtlicherer Rechner, farbigerer Mischungsverlauf und Kalender mit Häkchen\n• Bilder der vorgemischten Basis nach VG/PG-Verhältnis\n• Darstellungskorrekturen auf iPhone und Android",
+    "fr": "• Vérification de l’e-mail directement dans l’application ; EXE et PORTABLE se connectent seuls une fois vérifiés\n• Taux de change actuels de la CNB et prix du paquet de cigarettes dans la devise choisie\n• La langue est commune à tout le compte sur tous les appareils\n• Sauvegarde de toutes les données juste avant chaque mise à jour\n• Nouveau logo, icônes À propos et Statistiques, édition affichée à la connexion\n• Bouton Aide (F1), manuel complet et raccourcis clavier Ctrl+1 à Ctrl+7\n• Calculateur plus clair, historique des lots plus coloré et calendrier avec coches\n• Images de la base prémélangée selon le rapport VG/PG\n• Corrections d’affichage sur iPhone et Android",
+    "pl": "• Weryfikacja e-maila bezpośrednio w aplikacji; EXE i PORTABLE logują się same po weryfikacji\n• Aktualne kursy walut ČNB i cena paczki papierosów w wybranej walucie\n• Język jest wspólny dla całego konta na wszystkich urządzeniach\n• Kopia zapasowa wszystkich danych tuż przed każdą aktualizacją\n• Nowe logo, ikony O programie i Statystyki, oznaczenie wersji przy logowaniu\n• Przycisk Pomoc (F1), pełna instrukcja i skróty klawiszowe Ctrl+1 do Ctrl+7\n• Czytelniejszy kalkulator, bardziej kolorowa historia partii i kalendarz z ptaszkami\n• Obrazy gotowej bazy według proporcji VG/PG\n• Poprawki wyświetlania na iPhonie i Androidzie",
+    "es": "• Verificación del correo directamente en la aplicación; EXE y PORTABLE inician sesión solos tras la verificación\n• Tipos de cambio actuales del CNB y precio del paquete de cigarrillos en la moneda elegida\n• El idioma es común para toda la cuenta en todos los dispositivos\n• Copia de seguridad de todos los datos justo antes de cada actualización\n• Nuevo logotipo, iconos de Acerca de y Estadísticas, edición indicada al iniciar sesión\n• Botón Ayuda (F1), manual completo y atajos de teclado Ctrl+1 a Ctrl+7\n• Calculadora más clara, historial de lotes más colorido y calendario con marcas\n• Imágenes de la base premezclada según la proporción VG/PG\n• Correcciones de visualización en iPhone y Android"
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.7_WINDOWS.zip",
-      "size": 24578767,
-      "sha256": "182bc60dd0b65e26df64362e446c922c9bc6bb0764edaa707e8bb47b1a32629b",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7/KalkulackaELiquidu_2.7_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.7.1_WINDOWS.zip",
+      "size": 26127078,
+      "sha256": "aaad169a287646ef603a2d1b226d32fcce976665a73bf52d487cd405049b3532",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.7_PORTABLE.zip",
-      "size": 24580811,
-      "sha256": "8bd9a53c69d3562b7e16fbc4aa8f5b7ce8e8bf639a2f8761717af7be9051aee5",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7/KalkulackaELiquidu_2.7_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.7.1_PORTABLE.zip",
+      "size": 26131686,
+      "sha256": "b8f8617f2926ea6cd20e60fde20398a36ca9bf897e2c67bc4c6e93a0a7476e5c",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_PORTABLE.zip"
+    }
+  },
+  "downloads": {
+    "setup": {
+      "name": "KalkulackaELiquidu_2.7.1_Setup.exe",
+      "size": 41262425,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_Setup.exe"
+    },
+    "portable": {
+      "name": "KalkulackaELiquidu_2.7.1_PORTABLE_kompletni.zip",
+      "size": 26551474,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_PORTABLE_kompletni.zip"
     }
   }
 }
