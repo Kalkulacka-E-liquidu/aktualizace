@@ -1,40 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.7.1",
+  "version": "2.7.2",
   "date": "2026-12-11",
   "min_version": "2.7",
   "notes": {
-    "cs": "• Ověření e-mailu přímo v aplikaci; EXE a PORTABLE se po ověření samy přihlásí\n• Aktuální kurzy měn ČNB a cena krabičky cigaret ve zvolené měně\n• Jazyk je společný pro celý účet na všech zařízeních\n• Záloha všech dat těsně před každou aktualizací\n• Nové logo, ikony O programu a Statistiky, štítek edice v přihlášení\n• Tlačítko Nápověda (F1), Kompletní návod a klávesové zkratky Ctrl+1 až Ctrl+7\n• Přehlednější kalkulačka, barevnější historie várek a kalendář s fajfkou\n• Obrázky předmíchané báze podle poměru VG/PG\n• Opravy zobrazení na iPhonu a Androidu",
-    "en": "• Email verification right in the app; EXE and PORTABLE sign in automatically once verified\n• Current CNB exchange rates and the cigarette pack price in the selected currency\n• The language is shared by the whole account on all devices\n• Backup of all data right before every update\n• New logo, About and Statistics icons, edition label on the sign-in screen\n• Help button (F1), complete manual and keyboard shortcuts Ctrl+1 to Ctrl+7\n• Clearer calculator, more colourful batch history and a calendar with check marks\n• Premixed base pictures according to the VG/PG ratio\n• Display fixes on iPhone and Android",
-    "de": "• E-Mail-Bestätigung direkt in der App; EXE und PORTABLE melden sich nach der Bestätigung selbst an\n• Aktuelle CNB-Wechselkurse und Preis der Zigarettenschachtel in der gewählten Währung\n• Die Sprache gilt für das ganze Konto auf allen Geräten\n• Sicherung aller Daten direkt vor jedem Update\n• Neues Logo, Symbole für „Über das Programm“ und Statistiken, Editionsangabe bei der Anmeldung\n• Hilfe-Schaltfläche (F1), vollständige Anleitung und Tastenkürzel Strg+1 bis Strg+7\n• Übersichtlicherer Rechner, farbigerer Mischungsverlauf und Kalender mit Häkchen\n• Bilder der vorgemischten Basis nach VG/PG-Verhältnis\n• Darstellungskorrekturen auf iPhone und Android",
-    "fr": "• Vérification de l’e-mail directement dans l’application ; EXE et PORTABLE se connectent seuls une fois vérifiés\n• Taux de change actuels de la CNB et prix du paquet de cigarettes dans la devise choisie\n• La langue est commune à tout le compte sur tous les appareils\n• Sauvegarde de toutes les données juste avant chaque mise à jour\n• Nouveau logo, icônes À propos et Statistiques, édition affichée à la connexion\n• Bouton Aide (F1), manuel complet et raccourcis clavier Ctrl+1 à Ctrl+7\n• Calculateur plus clair, historique des lots plus coloré et calendrier avec coches\n• Images de la base prémélangée selon le rapport VG/PG\n• Corrections d’affichage sur iPhone et Android",
-    "pl": "• Weryfikacja e-maila bezpośrednio w aplikacji; EXE i PORTABLE logują się same po weryfikacji\n• Aktualne kursy walut ČNB i cena paczki papierosów w wybranej walucie\n• Język jest wspólny dla całego konta na wszystkich urządzeniach\n• Kopia zapasowa wszystkich danych tuż przed każdą aktualizacją\n• Nowe logo, ikony O programie i Statystyki, oznaczenie wersji przy logowaniu\n• Przycisk Pomoc (F1), pełna instrukcja i skróty klawiszowe Ctrl+1 do Ctrl+7\n• Czytelniejszy kalkulator, bardziej kolorowa historia partii i kalendarz z ptaszkami\n• Obrazy gotowej bazy według proporcji VG/PG\n• Poprawki wyświetlania na iPhonie i Androidzie",
-    "es": "• Verificación del correo directamente en la aplicación; EXE y PORTABLE inician sesión solos tras la verificación\n• Tipos de cambio actuales del CNB y precio del paquete de cigarrillos en la moneda elegida\n• El idioma es común para toda la cuenta en todos los dispositivos\n• Copia de seguridad de todos los datos justo antes de cada actualización\n• Nuevo logotipo, iconos de Acerca de y Estadísticas, edición indicada al iniciar sesión\n• Botón Ayuda (F1), manual completo y atajos de teclado Ctrl+1 a Ctrl+7\n• Calculadora más clara, historial de lotes más colorido y calendario con marcas\n• Imágenes de la base premezclada según la proporción VG/PG\n• Correcciones de visualización en iPhone y Android"
+    "cs": "• Hlášky v kalkulačce v přehledném pásu pod tlačítky, nic se nepřekrývá\n• Klávesové zkratky vypsané přímo v tlačítkách (Ctrl+1 až Ctrl+7, Ctrl+I, F1)\n• Logo kapky bez ořezu a čitelnější název v horní liště\n• Měna je společná pro celý účet, stejně jako jazyk\n• Červená tečka u účtu při konfliktu synchronizace\n• Ověření e-mailu bez zbytečné přihlašovací záložky v prohlížeči\n• Aktualizace si sama vyžádá práva správce a ukazuje okno průběhu\n• Historie verzí s daty a časy vydání\n• Opravy zobrazení na iPhonu (hlášky, obrázky báze VG/PG)",
+    "en": "• Calculator messages in a clear strip below the buttons, nothing overlaps\n• Keyboard shortcuts shown right in the buttons (Ctrl+1 to Ctrl+7, Ctrl+I, F1)\n• Drop logo no longer cropped and a more readable title in the top bar\n• The currency is shared by the whole account, like the language\n• Red dot on the account card when there is a sync conflict\n• Email verification without an unnecessary sign-in tab in the browser\n• Updates ask for administrator rights by themselves and show a progress window\n• Version history with release dates and times\n• Display fixes on iPhone (messages, VG/PG base pictures)",
+    "de": "• Meldungen im Rechner in einer übersichtlichen Leiste unter den Schaltflächen, nichts überlappt\n• Tastenkürzel direkt in den Schaltflächen (Strg+1 bis Strg+7, Strg+I, F1)\n• Tropfen-Logo ohne Beschnitt und besser lesbarer Titel in der oberen Leiste\n• Die Währung gilt wie die Sprache für das ganze Konto\n• Roter Punkt am Konto bei einem Synchronisierungskonflikt\n• E-Mail-Bestätigung ohne überflüssigen Anmelde-Tab im Browser\n• Updates fordern Administratorrechte selbst an und zeigen ein Fortschrittsfenster\n• Versionsverlauf mit Datum und Uhrzeit der Veröffentlichung\n• Darstellungskorrekturen auf dem iPhone (Meldungen, Bilder der VG/PG-Basis)",
+    "fr": "• Messages du calculateur dans une bande claire sous les boutons, plus de chevauchement\n• Raccourcis clavier affichés dans les boutons (Ctrl+1 à Ctrl+7, Ctrl+I, F1)\n• Logo de la goutte non rogné et titre plus lisible dans la barre supérieure\n• La devise est commune à tout le compte, comme la langue\n• Point rouge sur le compte en cas de conflit de synchronisation\n• Vérification de l’e-mail sans onglet de connexion inutile dans le navigateur\n• Les mises à jour demandent elles-mêmes les droits d’administrateur et affichent une fenêtre de progression\n• Historique des versions avec dates et heures de sortie\n• Corrections d’affichage sur iPhone (messages, images de la base VG/PG)",
+    "pl": "• Komunikaty kalkulatora w czytelnym pasku pod przyciskami, nic się nie nakłada\n• Skróty klawiszowe widoczne w przyciskach (Ctrl+1 do Ctrl+7, Ctrl+I, F1)\n• Logo kropli bez przycięcia i czytelniejsza nazwa na górnym pasku\n• Waluta jest wspólna dla całego konta, tak jak język\n• Czerwona kropka przy koncie w razie konfliktu synchronizacji\n• Weryfikacja e-maila bez zbędnej karty logowania w przeglądarce\n• Aktualizacja sama prosi o uprawnienia administratora i pokazuje okno postępu\n• Historia wersji z datą i godziną wydania\n• Poprawki wyświetlania na iPhonie (komunikaty, obrazy bazy VG/PG)",
+    "es": "• Mensajes de la calculadora en una franja clara bajo los botones, sin solapamientos\n• Atajos de teclado visibles en los botones (Ctrl+1 a Ctrl+7, Ctrl+I, F1)\n• Logotipo de la gota sin recortes y título más legible en la barra superior\n• La moneda es común para toda la cuenta, igual que el idioma\n• Punto rojo en la cuenta ante un conflicto de sincronización\n• Verificación del correo sin una pestaña de inicio de sesión innecesaria\n• Las actualizaciones piden por sí solas permisos de administrador y muestran una ventana de progreso\n• Historial de versiones con fecha y hora de lanzamiento\n• Correcciones de visualización en iPhone (mensajes, imágenes de la base VG/PG)"
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.7.1_WINDOWS.zip",
-      "size": 26127078,
-      "sha256": "aaad169a287646ef603a2d1b226d32fcce976665a73bf52d487cd405049b3532",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.7.2_WINDOWS.zip",
+      "size": 26255017,
+      "sha256": "64b6bcf8a66ff92e2d1ca96dbfcf11f0cc5e582a248b4fee6384c7ac30cc494b",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.7.1_PORTABLE.zip",
-      "size": 26131686,
-      "sha256": "b8f8617f2926ea6cd20e60fde20398a36ca9bf897e2c67bc4c6e93a0a7476e5c",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.7.2_PORTABLE.zip",
+      "size": 26257569,
+      "sha256": "d2ac8f408c2e36c7d37edc7928f960bc6223ebbdcf85b37ac7ee0b392203bb50",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
-      "name": "KalkulackaELiquidu_2.7.1_Setup.exe",
-      "size": 41262425,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_Setup.exe"
+      "name": "KalkulackaELiquidu_2.7.2_Setup.exe",
+      "size": 41389864,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_Setup.exe"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.7.1_PORTABLE_kompletni.zip",
-      "size": 26551474,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.1/KalkulackaELiquidu_2.7.1_PORTABLE_kompletni.zip"
+      "name": "KalkulackaELiquidu_2.7.2_PORTABLE_kompletni.zip",
+      "size": 26676674,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_PORTABLE_kompletni.zip"
     }
   }
 }
