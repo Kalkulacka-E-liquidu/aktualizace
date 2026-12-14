@@ -1,40 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.7.2",
-  "date": "2026-12-11",
+  "version": "2.8",
+  "date": "2026-12-14",
   "min_version": "2.7",
   "notes": {
-    "cs": "• Hlášky v kalkulačce v přehledném pásu pod tlačítky, nic se nepřekrývá\n• Klávesové zkratky vypsané přímo v tlačítkách (Ctrl+1 až Ctrl+7, Ctrl+I, F1)\n• Logo kapky bez ořezu a čitelnější název v horní liště\n• Měna je společná pro celý účet, stejně jako jazyk\n• Červená tečka u účtu při konfliktu synchronizace\n• Ověření e-mailu bez zbytečné přihlašovací záložky v prohlížeči\n• Aktualizace si sama vyžádá práva správce a ukazuje okno průběhu\n• Historie verzí s daty a časy vydání\n• Opravy zobrazení na iPhonu (hlášky, obrázky báze VG/PG)",
-    "en": "• Calculator messages in a clear strip below the buttons, nothing overlaps\n• Keyboard shortcuts shown right in the buttons (Ctrl+1 to Ctrl+7, Ctrl+I, F1)\n• Drop logo no longer cropped and a more readable title in the top bar\n• The currency is shared by the whole account, like the language\n• Red dot on the account card when there is a sync conflict\n• Email verification without an unnecessary sign-in tab in the browser\n• Updates ask for administrator rights by themselves and show a progress window\n• Version history with release dates and times\n• Display fixes on iPhone (messages, VG/PG base pictures)",
-    "de": "• Meldungen im Rechner in einer übersichtlichen Leiste unter den Schaltflächen, nichts überlappt\n• Tastenkürzel direkt in den Schaltflächen (Strg+1 bis Strg+7, Strg+I, F1)\n• Tropfen-Logo ohne Beschnitt und besser lesbarer Titel in der oberen Leiste\n• Die Währung gilt wie die Sprache für das ganze Konto\n• Roter Punkt am Konto bei einem Synchronisierungskonflikt\n• E-Mail-Bestätigung ohne überflüssigen Anmelde-Tab im Browser\n• Updates fordern Administratorrechte selbst an und zeigen ein Fortschrittsfenster\n• Versionsverlauf mit Datum und Uhrzeit der Veröffentlichung\n• Darstellungskorrekturen auf dem iPhone (Meldungen, Bilder der VG/PG-Basis)",
-    "fr": "• Messages du calculateur dans une bande claire sous les boutons, plus de chevauchement\n• Raccourcis clavier affichés dans les boutons (Ctrl+1 à Ctrl+7, Ctrl+I, F1)\n• Logo de la goutte non rogné et titre plus lisible dans la barre supérieure\n• La devise est commune à tout le compte, comme la langue\n• Point rouge sur le compte en cas de conflit de synchronisation\n• Vérification de l’e-mail sans onglet de connexion inutile dans le navigateur\n• Les mises à jour demandent elles-mêmes les droits d’administrateur et affichent une fenêtre de progression\n• Historique des versions avec dates et heures de sortie\n• Corrections d’affichage sur iPhone (messages, images de la base VG/PG)",
-    "pl": "• Komunikaty kalkulatora w czytelnym pasku pod przyciskami, nic się nie nakłada\n• Skróty klawiszowe widoczne w przyciskach (Ctrl+1 do Ctrl+7, Ctrl+I, F1)\n• Logo kropli bez przycięcia i czytelniejsza nazwa na górnym pasku\n• Waluta jest wspólna dla całego konta, tak jak język\n• Czerwona kropka przy koncie w razie konfliktu synchronizacji\n• Weryfikacja e-maila bez zbędnej karty logowania w przeglądarce\n• Aktualizacja sama prosi o uprawnienia administratora i pokazuje okno postępu\n• Historia wersji z datą i godziną wydania\n• Poprawki wyświetlania na iPhonie (komunikaty, obrazy bazy VG/PG)",
-    "es": "• Mensajes de la calculadora en una franja clara bajo los botones, sin solapamientos\n• Atajos de teclado visibles en los botones (Ctrl+1 a Ctrl+7, Ctrl+I, F1)\n• Logotipo de la gota sin recortes y título más legible en la barra superior\n• La moneda es común para toda la cuenta, igual que el idioma\n• Punto rojo en la cuenta ante un conflicto de sincronización\n• Verificación del correo sin una pestaña de inicio de sesión innecesaria\n• Las actualizaciones piden por sí solas permisos de administrador y muestran una ventana de progreso\n• Historial de versiones con fecha y hora de lanzamiento\n• Correcciones de visualización en iPhone (mensajes, imágenes de la base VG/PG)"
+    "cs": "• Sdílení receptur: tlačítko Sdílet vytvoří odkaz a kód, příjemce si recepturu uloží (bez cen a zásob)\n• Výchozí hodnoty kalkulačky v Nastavení (lahvička, nikotin, aroma, VG/PG)\n• Smazání účtu v Nastavení → Účet a zabezpečení\n• Bezpečnější změna e-mailu: na původní adresu přijde upozornění s možností změnu zrušit\n• Aktualizace jsou podepsané a program instaluje jen ověřené balíčky\n• Hlášky kalkulačky jako malé barevné štítky vpravo od tlačítek\n• Vlajky jazyků při registraci, přihlašovací okno si pamatuje zvolený jazyk\n• Nápověda úplně vpravo v horní liště",
+    "en": "• Recipe sharing: the Share button creates a link and a code, the recipient saves the recipe (no prices or stock)\n• Default calculator values in Settings (bottle, nicotine, flavour, VG/PG)\n• Account deletion in Settings → Account and security\n• Safer email change: the original address receives a notice with an option to cancel the change\n• Updates are signed and the program installs only verified packages\n• Calculator messages as small coloured labels next to the buttons\n• Language flags in registration, the sign-in window remembers the chosen language\n• Help moved to the far right of the top bar",
+    "de": "• Rezepte teilen: Die Schaltfläche Teilen erstellt Link und Code, der Empfänger speichert das Rezept (ohne Preise und Bestand)\n• Standardwerte des Rechners in den Einstellungen (Flasche, Nikotin, Aroma, VG/PG)\n• Konto löschen unter Einstellungen → Konto und Sicherheit\n• Sicherere E-Mail-Änderung: Die ursprüngliche Adresse erhält einen Hinweis mit Widerrufsmöglichkeit\n• Updates sind signiert, das Programm installiert nur geprüfte Pakete\n• Meldungen des Rechners als kleine farbige Etiketten neben den Schaltflächen\n• Sprachflaggen bei der Registrierung, das Anmeldefenster merkt sich die gewählte Sprache\n• Hilfe ganz rechts in der oberen Leiste",
+    "fr": "• Partage de recettes : le bouton Partager crée un lien et un code, le destinataire enregistre la recette (sans prix ni stock)\n• Valeurs par défaut du calculateur dans les paramètres (flacon, nicotine, arôme, VG/PG)\n• Suppression du compte dans Paramètres → Compte et sécurité\n• Changement d’e-mail plus sûr : l’adresse d’origine reçoit un avis avec possibilité d’annuler\n• Les mises à jour sont signées, le programme n’installe que des paquets vérifiés\n• Messages du calculateur sous forme de petites étiquettes colorées à côté des boutons\n• Drapeaux des langues à l’inscription, la fenêtre de connexion mémorise la langue choisie\n• Aide placée tout à droite de la barre supérieure",
+    "pl": "• Udostępnianie receptur: przycisk Udostępnij tworzy link i kod, odbiorca zapisuje recepturę (bez cen i zapasów)\n• Domyślne wartości kalkulatora w Ustawieniach (butelka, nikotyna, aromat, VG/PG)\n• Usuwanie konta w Ustawienia → Konto i bezpieczeństwo\n• Bezpieczniejsza zmiana e-maila: na pierwotny adres przychodzi powiadomienie z możliwością anulowania\n• Aktualizacje są podpisane, program instaluje tylko zweryfikowane pakiety\n• Komunikaty kalkulatora jako małe kolorowe etykiety obok przycisków\n• Flagi języków przy rejestracji, okno logowania pamięta wybrany język\n• Pomoc na samym prawym końcu górnego paska",
+    "es": "• Compartir recetas: el botón Compartir crea un enlace y un código, el destinatario guarda la receta (sin precios ni existencias)\n• Valores predeterminados de la calculadora en Ajustes (botella, nicotina, aroma, VG/PG)\n• Eliminación de la cuenta en Ajustes → Cuenta y seguridad\n• Cambio de correo más seguro: la dirección original recibe un aviso con opción de cancelar\n• Las actualizaciones están firmadas y el programa solo instala paquetes verificados\n• Mensajes de la calculadora como pequeñas etiquetas de color junto a los botones\n• Banderas de idioma en el registro, la ventana de inicio de sesión recuerda el idioma elegido\n• Ayuda en el extremo derecho de la barra superior"
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.7.2_WINDOWS.zip",
-      "size": 26255017,
-      "sha256": "64b6bcf8a66ff92e2d1ca96dbfcf11f0cc5e582a248b4fee6384c7ac30cc494b",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.8_WINDOWS.zip",
+      "size": 26278195,
+      "sha256": "ea9980a8b729e120af6c8f1aca1d33f7fa06572f01e9341a3132d569e82f9610",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.7.2_PORTABLE.zip",
-      "size": 26257569,
-      "sha256": "d2ac8f408c2e36c7d37edc7928f960bc6223ebbdcf85b37ac7ee0b392203bb50",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.8_PORTABLE.zip",
+      "size": 26278386,
+      "sha256": "b7a3bb6b7e5958dc5e1b7099c22e1349b5faecfea49b42be33af51ac136cae77",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
-      "name": "KalkulackaELiquidu_2.7.2_Setup.exe",
-      "size": 41389864,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_Setup.exe"
+      "name": "KalkulackaELiquidu_2.8_Setup.exe",
+      "size": 41413159,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_Setup.exe"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.7.2_PORTABLE_kompletni.zip",
-      "size": 26676674,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.7.2/KalkulackaELiquidu_2.7.2_PORTABLE_kompletni.zip"
+      "name": "KalkulackaELiquidu_2.8_PORTABLE_kompletni.zip",
+      "size": 26696732,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_PORTABLE_kompletni.zip"
     }
   }
 }
