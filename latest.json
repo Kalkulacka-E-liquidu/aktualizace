@@ -1,40 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.8",
-  "date": "2026-12-14",
+  "version": "2.8.1",
+  "date": "2026-12-15",
   "min_version": "2.7",
   "notes": {
-    "cs": "• Sdílení receptur: tlačítko Sdílet vytvoří odkaz a kód, příjemce si recepturu uloží (bez cen a zásob)\n• Výchozí hodnoty kalkulačky v Nastavení (lahvička, nikotin, aroma, VG/PG)\n• Smazání účtu v Nastavení → Účet a zabezpečení\n• Bezpečnější změna e-mailu: na původní adresu přijde upozornění s možností změnu zrušit\n• Aktualizace jsou podepsané a program instaluje jen ověřené balíčky\n• Hlášky kalkulačky jako malé barevné štítky vpravo od tlačítek\n• Vlajky jazyků při registraci, přihlašovací okno si pamatuje zvolený jazyk\n• Nápověda úplně vpravo v horní liště",
-    "en": "• Recipe sharing: the Share button creates a link and a code, the recipient saves the recipe (no prices or stock)\n• Default calculator values in Settings (bottle, nicotine, flavour, VG/PG)\n• Account deletion in Settings → Account and security\n• Safer email change: the original address receives a notice with an option to cancel the change\n• Updates are signed and the program installs only verified packages\n• Calculator messages as small coloured labels next to the buttons\n• Language flags in registration, the sign-in window remembers the chosen language\n• Help moved to the far right of the top bar",
-    "de": "• Rezepte teilen: Die Schaltfläche Teilen erstellt Link und Code, der Empfänger speichert das Rezept (ohne Preise und Bestand)\n• Standardwerte des Rechners in den Einstellungen (Flasche, Nikotin, Aroma, VG/PG)\n• Konto löschen unter Einstellungen → Konto und Sicherheit\n• Sicherere E-Mail-Änderung: Die ursprüngliche Adresse erhält einen Hinweis mit Widerrufsmöglichkeit\n• Updates sind signiert, das Programm installiert nur geprüfte Pakete\n• Meldungen des Rechners als kleine farbige Etiketten neben den Schaltflächen\n• Sprachflaggen bei der Registrierung, das Anmeldefenster merkt sich die gewählte Sprache\n• Hilfe ganz rechts in der oberen Leiste",
-    "fr": "• Partage de recettes : le bouton Partager crée un lien et un code, le destinataire enregistre la recette (sans prix ni stock)\n• Valeurs par défaut du calculateur dans les paramètres (flacon, nicotine, arôme, VG/PG)\n• Suppression du compte dans Paramètres → Compte et sécurité\n• Changement d’e-mail plus sûr : l’adresse d’origine reçoit un avis avec possibilité d’annuler\n• Les mises à jour sont signées, le programme n’installe que des paquets vérifiés\n• Messages du calculateur sous forme de petites étiquettes colorées à côté des boutons\n• Drapeaux des langues à l’inscription, la fenêtre de connexion mémorise la langue choisie\n• Aide placée tout à droite de la barre supérieure",
-    "pl": "• Udostępnianie receptur: przycisk Udostępnij tworzy link i kod, odbiorca zapisuje recepturę (bez cen i zapasów)\n• Domyślne wartości kalkulatora w Ustawieniach (butelka, nikotyna, aromat, VG/PG)\n• Usuwanie konta w Ustawienia → Konto i bezpieczeństwo\n• Bezpieczniejsza zmiana e-maila: na pierwotny adres przychodzi powiadomienie z możliwością anulowania\n• Aktualizacje są podpisane, program instaluje tylko zweryfikowane pakiety\n• Komunikaty kalkulatora jako małe kolorowe etykiety obok przycisków\n• Flagi języków przy rejestracji, okno logowania pamięta wybrany język\n• Pomoc na samym prawym końcu górnego paska",
-    "es": "• Compartir recetas: el botón Compartir crea un enlace y un código, el destinatario guarda la receta (sin precios ni existencias)\n• Valores predeterminados de la calculadora en Ajustes (botella, nicotina, aroma, VG/PG)\n• Eliminación de la cuenta en Ajustes → Cuenta y seguridad\n• Cambio de correo más seguro: la dirección original recibe un aviso con opción de cancelar\n• Las actualizaciones están firmadas y el programa solo instala paquetes verificados\n• Mensajes de la calculadora como pequeñas etiquetas de color junto a los botones\n• Banderas de idioma en el registro, la ventana de inicio de sesión recuerda el idioma elegido\n• Ayuda en el extremo derecho de la barra superior"
+    "cs": "• Nastavení přehledněji: účet a předvolby přes celou šířku, Smazat účet v oddělené zóně\n• Výběr měny s obrázky bankovek\n• Číselná pole bez šipek nahoru a dolů\n• Neaktivní tlačítko Potvrdit míchání ukáže důvod v bublině\n• Upravené okno Sdílet recepturu\n• Popis aktualizace vždy v jazyce aplikace",
+    "en": "• Clearer Settings: account and preferences at full width, Delete account in a separate zone\n• Currency picker with banknote pictures\n• Number fields without up/down arrows\n• The inactive Confirm mixing button shows the reason in a tooltip\n• Improved Share recipe window\n• Update notes always in the app language",
+    "de": "• Übersichtlichere Einstellungen: Konto und Einstellungen in voller Breite, Konto löschen in eigenem Bereich\n• Währungsauswahl mit Banknotenbildern\n• Zahlenfelder ohne Pfeile\n• Die inaktive Schaltfläche „Mischen bestätigen“ zeigt den Grund in einem Hinweis\n• Verbessertes Fenster „Rezept teilen“\n• Update-Beschreibung immer in der App-Sprache",
+    "fr": "• Paramètres plus clairs : compte et préférences en pleine largeur, suppression du compte dans une zone séparée\n• Choix de la devise avec images de billets\n• Champs numériques sans flèches\n• Le bouton inactif Confirmer le mélange affiche la raison dans une info-bulle\n• Fenêtre Partager la recette améliorée\n• Notes de mise à jour toujours dans la langue de l’application",
+    "pl": "• Czytelniejsze Ustawienia: konto i preferencje na całą szerokość, Usuń konto w osobnej strefie\n• Wybór waluty z obrazkami banknotów\n• Pola liczbowe bez strzałek\n• Nieaktywny przycisk Potwierdź mieszanie pokazuje powód w dymku\n• Poprawione okno Udostępnij recepturę\n• Opis aktualizacji zawsze w języku aplikacji",
+    "es": "• Ajustes más claros: cuenta y preferencias a todo el ancho, Eliminar cuenta en una zona aparte\n• Selector de moneda con imágenes de billetes\n• Campos numéricos sin flechas\n• El botón inactivo Confirmar mezcla muestra el motivo en un aviso\n• Ventana Compartir receta mejorada\n• Notas de actualización siempre en el idioma de la aplicación"
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.8_WINDOWS.zip",
-      "size": 26278195,
-      "sha256": "ea9980a8b729e120af6c8f1aca1d33f7fa06572f01e9341a3132d569e82f9610",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.8.1_WINDOWS.zip",
+      "size": 26279899,
+      "sha256": "693f8d37652b859550449a96c10aa87b7040bc58c1b7aaaaa7c0262de7d69362",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.8_PORTABLE.zip",
-      "size": 26278386,
-      "sha256": "b7a3bb6b7e5958dc5e1b7099c22e1349b5faecfea49b42be33af51ac136cae77",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.8.1_PORTABLE.zip",
+      "size": 26281534,
+      "sha256": "36bdf07d16e665e527b1e5c38e63e5d365d0d0a3103adc0f0d49e3bec76dd129",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
-      "name": "KalkulackaELiquidu_2.8_Setup.exe",
-      "size": 41413159,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_Setup.exe"
+      "name": "KalkulackaELiquidu_2.8.1_Setup.exe",
+      "size": 41414591,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_Setup.exe"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.8_PORTABLE_kompletni.zip",
-      "size": 26696732,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8/KalkulackaELiquidu_2.8_PORTABLE_kompletni.zip"
+      "name": "KalkulackaELiquidu_2.8.1_PORTABLE_kompletni.zip",
+      "size": 26701327,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_PORTABLE_kompletni.zip"
     }
   }
 }
