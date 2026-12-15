@@ -1,40 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.8.1",
+  "version": "2.9",
   "date": "2026-12-15",
-  "min_version": "2.7",
+  "min_version": "2.8.1",
   "notes": {
-    "cs": "• Nastavení přehledněji: účet a předvolby přes celou šířku, Smazat účet v oddělené zóně\n• Výběr měny s obrázky bankovek\n• Číselná pole bez šipek nahoru a dolů\n• Neaktivní tlačítko Potvrdit míchání ukáže důvod v bublině\n• Upravené okno Sdílet recepturu\n• Popis aktualizace vždy v jazyce aplikace\n• Měna v kartě Účet pod výběrem jazyka\n• Statistiky mají 6 bublin – nově Úspora za období\n• Na iPhonu se okna a pole už nepřibližují",
-    "en": "• Clearer Settings: account and preferences at full width, Delete account in a separate zone\n• Currency picker with banknote pictures\n• Number fields without up/down arrows\n• The inactive Confirm mixing button shows the reason in a tooltip\n• Improved Share recipe window\n• Update notes always in the app language\n• Currency in the Account card under the language picker\n• Statistics have 6 tiles – new Savings for the period\n• On iPhone, windows and fields no longer zoom in",
-    "de": "• Übersichtlichere Einstellungen: Konto und Einstellungen in voller Breite, Konto löschen in eigenem Bereich\n• Währungsauswahl mit Banknotenbildern\n• Zahlenfelder ohne Pfeile\n• Die inaktive Schaltfläche „Mischen bestätigen“ zeigt den Grund in einem Hinweis\n• Verbessertes Fenster „Rezept teilen“\n• Update-Beschreibung immer in der App-Sprache\n• Währung in der Kontokarte unter der Sprachauswahl\n• Statistiken mit 6 Kacheln – neu Ersparnis im Zeitraum\n• Auf dem iPhone zoomen Fenster und Felder nicht mehr",
-    "fr": "• Paramètres plus clairs : compte et préférences en pleine largeur, suppression du compte dans une zone séparée\n• Choix de la devise avec images de billets\n• Champs numériques sans flèches\n• Le bouton inactif Confirmer le mélange affiche la raison dans une info-bulle\n• Fenêtre Partager la recette améliorée\n• Notes de mise à jour toujours dans la langue de l’application\n• Devise dans la carte Compte sous le choix de la langue\n• Statistiques avec 6 tuiles – nouvelle Économie sur la période\n• Sur iPhone, les fenêtres et champs ne zooment plus",
-    "pl": "• Czytelniejsze Ustawienia: konto i preferencje na całą szerokość, Usuń konto w osobnej strefie\n• Wybór waluty z obrazkami banknotów\n• Pola liczbowe bez strzałek\n• Nieaktywny przycisk Potwierdź mieszanie pokazuje powód w dymku\n• Poprawione okno Udostępnij recepturę\n• Opis aktualizacji zawsze w języku aplikacji\n• Waluta w karcie Konto pod wyborem języka\n• Statystyki mają 6 kafelków – nowa Oszczędność za okres\n• Na iPhonie okna i pola już się nie powiększają",
-    "es": "• Ajustes más claros: cuenta y preferencias a todo el ancho, Eliminar cuenta en una zona aparte\n• Selector de moneda con imágenes de billetes\n• Campos numéricos sin flechas\n• El botón inactivo Confirmar mezcla muestra el motivo en un aviso\n• Ventana Compartir receta mejorada\n• Notas de actualización siempre en el idioma de la aplicación\n• Moneda en la tarjeta Cuenta bajo el selector de idioma\n• Estadísticas con 6 tarjetas – nuevo Ahorro del periodo\n• En iPhone, las ventanas y los campos ya no se amplían"
+    "cs": "• Zabezpečení proti zkopírování a úpravám programu.\n• Kód webu i aplikace je zatemněný (nečitelný).\n• Program pro Windows je přeložený do strojového kódu.\n• Vzhled je zašifrovaný a načítá se jen z paměti.\n• Při spuštění se kontroluje neporušenost – změněný program se jen odmítne spustit.\n• Doplněno právní upozornění o autorských právech.\n• Všechny funkce a výpočty zůstávají beze změny.",
+    "en": "• Protection against copying and tampering with the program.\n• Web and app code is obfuscated (unreadable).\n• The Windows program is compiled to machine code.\n• The interface is encrypted and loaded only from memory.\n• Integrity is checked at startup – a modified program simply refuses to start.\n• A copyright notice has been added.\n• All features and calculations stay the same.",
+    "de": "• Schutz vor Kopieren und Manipulation des Programms.\n• Web- und App-Code ist verschleiert (unlesbar).\n• Das Windows-Programm ist in Maschinencode übersetzt.\n• Die Oberfläche ist verschlüsselt und wird nur aus dem Speicher geladen.\n• Beim Start wird die Integrität geprüft – ein verändertes Programm startet einfach nicht.\n• Ein Urheberrechtshinweis wurde hinzugefügt.\n• Alle Funktionen und Berechnungen bleiben unverändert.",
+    "fr": "• Protection contre la copie et la modification du programme.\n• Le code web et application est obfusqué (illisible).\n• Le programme Windows est compilé en code machine.\n• L’interface est chiffrée et chargée uniquement depuis la mémoire.\n• L’intégrité est vérifiée au démarrage – un programme modifié refuse simplement de démarrer.\n• Une mention de droits d’auteur a été ajoutée.\n• Toutes les fonctions et tous les calculs restent identiques.",
+    "pl": "• Ochrona przed kopiowaniem i modyfikacją programu.\n• Kod strony i aplikacji jest zaciemniony (nieczytelny).\n• Program dla Windows jest skompilowany do kodu maszynowego.\n• Interfejs jest zaszyfrowany i wczytywany tylko z pamięci.\n• Przy starcie sprawdzana jest integralność – zmieniony program po prostu się nie uruchomi.\n• Dodano informację o prawach autorskich.\n• Wszystkie funkcje i obliczenia pozostają bez zmian.",
+    "es": "• Protección contra la copia y la manipulación del programa.\n• El código web y de la aplicación está ofuscado (ilegible).\n• El programa para Windows está compilado a código máquina.\n• La interfaz está cifrada y se carga solo desde la memoria.\n• Se comprueba la integridad al iniciar: un programa modificado simplemente no se inicia.\n• Se ha añadido un aviso de derechos de autor.\n• Todas las funciones y cálculos permanecen igual."
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.8.1_WINDOWS.zip",
-      "size": 26282728,
-      "sha256": "312c8ea372c7533660c62f91fdbadc54e7af4d084a53cbb181c67ff5617519fb",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.9_WINDOWS.zip",
+      "size": 27839093,
+      "sha256": "e1577224458abc26fd253c6ba1bf68ac9a4b9ac4f8778dc43daf9e034bc9eadb",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.8.1_PORTABLE.zip",
-      "size": 26282953,
-      "sha256": "f54418505fc24ce7e216b469b0b5241335739dab57358ac150ab99911e086950",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.9_PORTABLE.zip",
+      "size": 27840865,
+      "sha256": "0ec8529d4c95b48ba96ff8cff31db2be35123bf72545648529013afa52da5d1a",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
-      "name": "KalkulackaELiquidu_2.8.1_Setup.exe",
-      "size": 41417489,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_Setup.exe"
+      "name": "KalkulackaELiquidu_2.9_Setup.exe",
+      "size": 43852935,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_Setup.exe"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.8.1_PORTABLE_kompletni.zip",
-      "size": 26701878,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_PORTABLE_kompletni.zip"
+      "name": "KalkulackaELiquidu_2.9_PORTABLE_kompletni.zip",
+      "size": 28291237,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_PORTABLE_kompletni.zip"
     }
   }
 }
