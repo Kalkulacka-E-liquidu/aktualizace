@@ -4,36 +4,36 @@
   "date": "2026-12-15",
   "min_version": "2.7",
   "notes": {
-    "cs": "• Nastavení přehledněji: účet a předvolby přes celou šířku, Smazat účet v oddělené zóně\n• Výběr měny s obrázky bankovek\n• Číselná pole bez šipek nahoru a dolů\n• Neaktivní tlačítko Potvrdit míchání ukáže důvod v bublině\n• Upravené okno Sdílet recepturu\n• Popis aktualizace vždy v jazyce aplikace",
-    "en": "• Clearer Settings: account and preferences at full width, Delete account in a separate zone\n• Currency picker with banknote pictures\n• Number fields without up/down arrows\n• The inactive Confirm mixing button shows the reason in a tooltip\n• Improved Share recipe window\n• Update notes always in the app language",
-    "de": "• Übersichtlichere Einstellungen: Konto und Einstellungen in voller Breite, Konto löschen in eigenem Bereich\n• Währungsauswahl mit Banknotenbildern\n• Zahlenfelder ohne Pfeile\n• Die inaktive Schaltfläche „Mischen bestätigen“ zeigt den Grund in einem Hinweis\n• Verbessertes Fenster „Rezept teilen“\n• Update-Beschreibung immer in der App-Sprache",
-    "fr": "• Paramètres plus clairs : compte et préférences en pleine largeur, suppression du compte dans une zone séparée\n• Choix de la devise avec images de billets\n• Champs numériques sans flèches\n• Le bouton inactif Confirmer le mélange affiche la raison dans une info-bulle\n• Fenêtre Partager la recette améliorée\n• Notes de mise à jour toujours dans la langue de l’application",
-    "pl": "• Czytelniejsze Ustawienia: konto i preferencje na całą szerokość, Usuń konto w osobnej strefie\n• Wybór waluty z obrazkami banknotów\n• Pola liczbowe bez strzałek\n• Nieaktywny przycisk Potwierdź mieszanie pokazuje powód w dymku\n• Poprawione okno Udostępnij recepturę\n• Opis aktualizacji zawsze w języku aplikacji",
-    "es": "• Ajustes más claros: cuenta y preferencias a todo el ancho, Eliminar cuenta en una zona aparte\n• Selector de moneda con imágenes de billetes\n• Campos numéricos sin flechas\n• El botón inactivo Confirmar mezcla muestra el motivo en un aviso\n• Ventana Compartir receta mejorada\n• Notas de actualización siempre en el idioma de la aplicación"
+    "cs": "• Nastavení přehledněji: účet a předvolby přes celou šířku, Smazat účet v oddělené zóně\n• Výběr měny s obrázky bankovek\n• Číselná pole bez šipek nahoru a dolů\n• Neaktivní tlačítko Potvrdit míchání ukáže důvod v bublině\n• Upravené okno Sdílet recepturu\n• Popis aktualizace vždy v jazyce aplikace\n• Měna v kartě Účet pod výběrem jazyka\n• Statistiky mají 6 bublin – nově Úspora za období\n• Na iPhonu se okna a pole už nepřibližují",
+    "en": "• Clearer Settings: account and preferences at full width, Delete account in a separate zone\n• Currency picker with banknote pictures\n• Number fields without up/down arrows\n• The inactive Confirm mixing button shows the reason in a tooltip\n• Improved Share recipe window\n• Update notes always in the app language\n• Currency in the Account card under the language picker\n• Statistics have 6 tiles – new Savings for the period\n• On iPhone, windows and fields no longer zoom in",
+    "de": "• Übersichtlichere Einstellungen: Konto und Einstellungen in voller Breite, Konto löschen in eigenem Bereich\n• Währungsauswahl mit Banknotenbildern\n• Zahlenfelder ohne Pfeile\n• Die inaktive Schaltfläche „Mischen bestätigen“ zeigt den Grund in einem Hinweis\n• Verbessertes Fenster „Rezept teilen“\n• Update-Beschreibung immer in der App-Sprache\n• Währung in der Kontokarte unter der Sprachauswahl\n• Statistiken mit 6 Kacheln – neu Ersparnis im Zeitraum\n• Auf dem iPhone zoomen Fenster und Felder nicht mehr",
+    "fr": "• Paramètres plus clairs : compte et préférences en pleine largeur, suppression du compte dans une zone séparée\n• Choix de la devise avec images de billets\n• Champs numériques sans flèches\n• Le bouton inactif Confirmer le mélange affiche la raison dans une info-bulle\n• Fenêtre Partager la recette améliorée\n• Notes de mise à jour toujours dans la langue de l’application\n• Devise dans la carte Compte sous le choix de la langue\n• Statistiques avec 6 tuiles – nouvelle Économie sur la période\n• Sur iPhone, les fenêtres et champs ne zooment plus",
+    "pl": "• Czytelniejsze Ustawienia: konto i preferencje na całą szerokość, Usuń konto w osobnej strefie\n• Wybór waluty z obrazkami banknotów\n• Pola liczbowe bez strzałek\n• Nieaktywny przycisk Potwierdź mieszanie pokazuje powód w dymku\n• Poprawione okno Udostępnij recepturę\n• Opis aktualizacji zawsze w języku aplikacji\n• Waluta w karcie Konto pod wyborem języka\n• Statystyki mają 6 kafelków – nowa Oszczędność za okres\n• Na iPhonie okna i pola już się nie powiększają",
+    "es": "• Ajustes más claros: cuenta y preferencias a todo el ancho, Eliminar cuenta en una zona aparte\n• Selector de moneda con imágenes de billetes\n• Campos numéricos sin flechas\n• El botón inactivo Confirmar mezcla muestra el motivo en un aviso\n• Ventana Compartir receta mejorada\n• Notas de actualización siempre en el idioma de la aplicación\n• Moneda en la tarjeta Cuenta bajo el selector de idioma\n• Estadísticas con 6 tarjetas – nuevo Ahorro del periodo\n• En iPhone, las ventanas y los campos ya no se amplían"
   },
   "packages": {
     "exe": {
       "name": "KalkulackaELiquidu_2.8.1_WINDOWS.zip",
-      "size": 26279899,
-      "sha256": "693f8d37652b859550449a96c10aa87b7040bc58c1b7aaaaa7c0262de7d69362",
+      "size": 26279697,
+      "sha256": "31da8185e89d10cb88eda874c7ecc84be98bd7befeed9c5cfaedc18f61c9d55a",
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_WINDOWS.zip"
     },
     "portable": {
       "name": "KalkulackaELiquidu_2.8.1_PORTABLE.zip",
-      "size": 26281534,
-      "sha256": "36bdf07d16e665e527b1e5c38e63e5d365d0d0a3103adc0f0d49e3bec76dd129",
+      "size": 26284188,
+      "sha256": "38ab3a63fc6d1f7120918e8a77d9d4bddf69e67f65f959fc88608c1a64991460",
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
       "name": "KalkulackaELiquidu_2.8.1_Setup.exe",
-      "size": 41414591,
+      "size": 41414828,
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_Setup.exe"
     },
     "portable": {
       "name": "KalkulackaELiquidu_2.8.1_PORTABLE_kompletni.zip",
-      "size": 26701327,
+      "size": 26702623,
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.8.1/KalkulackaELiquidu_2.8.1_PORTABLE_kompletni.zip"
     }
   }
