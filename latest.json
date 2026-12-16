@@ -1,40 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.9.1",
+  "version": "2.9.2",
   "date": "2026-12-16",
   "min_version": "2.8.1",
   "notes": {
-    "cs": "• Nová rubrika Nákupní seznam synchronizovaná mezi zařízeními – nachystáte na počítači, nakoupíte přes mobil.\n• Ve skladu přibyl u každé položky košík pro přidání do nákupního seznamu.\n• Kalkulačka automaticky načítá i booster a aroma; cena za ml je všude na 2 desetinná místa.\n• Historie a kalendář jsou nově graficky zpracované.\n• Sjednocené barvy potvrzovacích oken (mazání červeně, obnovení zeleně).\n• QR kód na návod v okně O programu.\n• Řada drobných oprav zobrazení a překladů.",
-    "en": "• New Shopping list section synchronized across devices – prepare it on your computer, buy on your phone.\n• Each stock item now has a cart to add it to the shopping list.\n• The calculator now auto-selects booster and flavor; price per ml is shown with 2 decimals everywhere.\n• History and calendar are now graphical.\n• Unified confirmation dialog colors (delete in red, restore in green).\n• A QR code to the manual in the About window.\n• Many small display and translation fixes.",
-    "de": "• Neuer Bereich Einkaufsliste, zwischen Geräten synchronisiert – am Computer vorbereiten, per Telefon einkaufen.\n• Jeder Lagerartikel hat jetzt einen Warenkorb zum Hinzufügen zur Einkaufsliste.\n• Der Rechner wählt Booster und Aroma automatisch; Preis pro ml überall mit 2 Dezimalstellen.\n• Verlauf und Kalender sind jetzt grafisch.\n• Einheitliche Farben der Bestätigungsfenster (Löschen rot, Wiederherstellen grün).\n• Ein QR-Code zur Anleitung im Fenster Über.\n• Viele kleine Darstellungs- und Übersetzungskorrekturen.",
-    "fr": "• Nouvelle section Liste de courses synchronisée entre les appareils – préparez-la sur l’ordinateur, achetez sur le téléphone.\n• Chaque article du stock dispose désormais d’un panier pour l’ajouter à la liste.\n• Le calculateur sélectionne automatiquement le booster et l’arôme ; prix par ml partout avec 2 décimales.\n• L’historique et le calendrier sont désormais graphiques.\n• Couleurs unifiées des fenêtres de confirmation (suppression en rouge, restauration en vert).\n• Un QR code vers le manuel dans la fenêtre À propos.\n• De nombreuses petites corrections d’affichage et de traduction.",
-    "pl": "• Nowa sekcja Lista zakupów synchronizowana między urządzeniami – przygotujesz na komputerze, kupisz przez telefon.\n• Każda pozycja magazynu ma teraz koszyk do dodania do listy zakupów.\n• Kalkulator automatycznie wybiera booster i aromat; cena za ml wszędzie z 2 miejscami po przecinku.\n• Historia i kalendarz są teraz graficzne.\n• Ujednolicone kolory okien potwierdzeń (usuwanie na czerwono, przywracanie na zielono).\n• Kod QR do instrukcji w oknie O programie.\n• Wiele drobnych poprawek wyświetlania i tłumaczeń.",
-    "es": "• Nueva sección Lista de la compra sincronizada entre dispositivos: prepárala en el ordenador, compra desde el móvil.\n• Cada artículo del almacén tiene ahora un carrito para añadirlo a la lista.\n• La calculadora selecciona automáticamente el booster y el aroma; precio por ml con 2 decimales en todas partes.\n• El historial y el calendario ahora son gráficos.\n• Colores unificados en las ventanas de confirmación (eliminar en rojo, restaurar en verde).\n• Un código QR al manual en la ventana Acerca de.\n• Muchas pequeñas correcciones visuales y de traducción."
+    "cs": "• VG/PG je nově plnohodnotný typ suroviny (vlastní volba, kategorie, řazení i fialová lahvička).\n• Výběr typu, převod i filtr kategorií mají rozbalovátka s ikonou a barvou lahvičky.\n• Sklad lze řadit podle typu; v podrobnostech zmizel zdvojený řádek Stav zásoby.\n• Vyčistit recepturu = návrat do výchozího stavu (nikotin 5, dávkování 10, suroviny se předvyberou).\n• Kalendář: štítky surovin obarvené podle typu, karty období s grafickými pilulkami (počet, ml, finance).\n• Statistiky: vývoj objemu po týdnech ve stylu Přehledu, úspora za rok v celých číslech, přehlednější legenda.\n• Zapsat nákup se na mobilu vejde bez vodorovného posouvání.\n• Konflikt synchronizace lze nově vyřešit přímo v aplikaci (přehled rozdílů a volba, kterou databázi ponechat) – z hlášky i z Nastavení.",
+    "en": "• VG/PG is now a full ingredient type (own option, category, sorting and purple bottle).\n• Type selection, transfer and the category filter use dropdowns with a bottle icon and color.\n• Stock can be sorted by type; the duplicate Stock status row was removed from details.\n• Clear recipe now resets to defaults (nicotine 5, flavor 10, ingredients pre-selected).\n• Calendar: ingredient tags colored by type, period cards with graphic pills (count, ml, cost).\n• Statistics: volume trend by week in the dashboard style, yearly savings as whole numbers, clearer legend.\n• Record purchase now fits on mobile without horizontal scrolling.\n• Sync conflicts can now be resolved inside the app (a diff overview and a choice of which database to keep) – from the notice and from Settings.",
+    "de": "• VG/PG ist jetzt ein vollwertiger Zutatentyp (eigene Auswahl, Kategorie, Sortierung und violette Flasche).\n• Typauswahl, Übertragung und der Kategoriefilter nutzen Dropdowns mit Flaschensymbol und Farbe.\n• Das Lager lässt sich nach Typ sortieren; die doppelte Zeile Lagerstatus wurde aus den Details entfernt.\n• Rezept leeren setzt jetzt auf Standardwerte zurück (Nikotin 5, Aroma 10, Zutaten vorausgewählt).\n• Kalender: Zutaten-Etiketten nach Typ gefärbt, Zeitraumkarten mit grafischen Pillen (Anzahl, ml, Kosten).\n• Statistiken: Volumenverlauf nach Wochen im Übersichtsstil, Jahresersparnis als ganze Zahlen, klarere Legende.\n• Einkauf erfassen passt auf dem Handy jetzt ohne horizontales Scrollen.\n• Synchronisierungskonflikte lassen sich jetzt in der App lösen (Übersicht der Unterschiede und Auswahl der zu behaltenden Datenbank) – aus der Meldung und aus den Einstellungen.",
+    "fr": "• VG/PG est désormais un type d’ingrédient à part entière (option, catégorie, tri et flacon violet).\n• Le choix du type, le transfert et le filtre de catégories utilisent des menus avec icône et couleur de flacon.\n• Le stock peut être trié par type ; la ligne en double État du stock a été retirée des détails.\n• Effacer la recette revient aux valeurs par défaut (nicotine 5, arôme 10, ingrédients présélectionnés).\n• Calendrier : étiquettes d’ingrédients colorées par type, cartes de période avec pastilles graphiques (nombre, ml, coût).\n• Statistiques : évolution du volume par semaine façon Aperçu, économies annuelles en nombres entiers, légende plus claire.\n• Enregistrer un achat tient désormais sur mobile sans défilement horizontal.\n• Les conflits de synchronisation se résolvent désormais dans l’application (aperçu des différences et choix de la base à conserver) – depuis l’avis et depuis les Réglages.",
+    "pl": "• VG/PG to teraz pełnoprawny typ surowca (własna opcja, kategoria, sortowanie i fioletowa butelka).\n• Wybór typu, przeniesienie i filtr kategorii mają listy z ikoną i kolorem butelki.\n• Magazyn można sortować według typu; z podglądu zniknął zdublowany wiersz Stan magazynowy.\n• Wyczyść recepturę przywraca teraz wartości domyślne (nikotyna 5, aromat 10, surowce wstępnie wybrane).\n• Kalendarz: etykiety surowców pokolorowane według typu, karty okresów z graficznymi pigułkami (liczba, ml, koszt).\n• Statystyki: rozwój objętości według tygodni w stylu Przeglądu, oszczędności roczne w liczbach całkowitych, czytelniejsza legenda.\n• Zapis zakupu mieści się teraz na telefonie bez przewijania w poziomie.\n• Konflikty synchronizacji można teraz rozwiązać w aplikacji (przegląd różnic i wybór, którą bazę zachować) – z komunikatu i z Ustawień.",
+    "es": "• VG/PG es ahora un tipo de ingrediente completo (opción propia, categoría, orden y frasco morado).\n• La selección de tipo, la transferencia y el filtro de categorías usan desplegables con icono y color de frasco.\n• El almacén se puede ordenar por tipo; se quitó la fila duplicada Estado del stock de los detalles.\n• Limpiar la receta ahora restablece los valores predeterminados (nicotina 5, aroma 10, ingredientes preseleccionados).\n• Calendario: etiquetas de ingredientes coloreadas por tipo, tarjetas de periodo con pastillas gráficas (cantidad, ml, coste).\n• Estadísticas: evolución del volumen por semanas al estilo del Resumen, ahorro anual en números enteros, leyenda más clara.\n• Registrar compra ahora cabe en el móvil sin desplazamiento horizontal.\n• Los conflictos de sincronización ya se pueden resolver dentro de la app (resumen de diferencias y elección de qué base conservar): desde el aviso y desde Ajustes."
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.9.1_WINDOWS.zip",
-      "size": 27885623,
-      "sha256": "ac25221325c732adabe86216077f7baa3fed9e40713e8809a0165bfe4dcd6f44",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.9.2_WINDOWS.zip",
+      "size": 27917649,
+      "sha256": "4ead1c2b45d5e2da726a49f4262644fff0fe5753b6c80179b35519e64fb2bb86",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.2/KalkulackaELiquidu_2.9.2_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.9.1_PORTABLE.zip",
-      "size": 27887404,
-      "sha256": "cbe209ef0362f3b1d4091c585dab4e70444bffdba6059ff71f50ac695b72a752",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.9.2_PORTABLE.zip",
+      "size": 27919423,
+      "sha256": "acfc67505739dea2e12e84b6f8b74f9b5e42c04df513a41e8589633a4fa3d955",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.2/KalkulackaELiquidu_2.9.2_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
-      "name": "KalkulackaELiquidu_2.9.1_Setup.exe",
-      "size": 43899762,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_Setup.exe"
+      "name": "KalkulackaELiquidu_2.9.2_Setup.exe",
+      "size": 43929564,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.2/KalkulackaELiquidu_2.9.2_Setup.exe"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.9.1_PORTABLE_kompletni.zip",
-      "size": 28338223,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_PORTABLE_kompletni.zip"
+      "name": "KalkulackaELiquidu_2.9.2_PORTABLE_kompletni.zip",
+      "size": 28369308,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.2/KalkulackaELiquidu_2.9.2_PORTABLE_kompletni.zip"
     }
   }
 }
