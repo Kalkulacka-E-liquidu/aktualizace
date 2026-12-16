@@ -1,34 +1,44 @@
-# Aktualizace – Kalkulačka E-liquidů
+# WEB – Kalkulačka E-liquidů 2.9.3
 
-Veřejný repozitář, ze kterého si programy EXE a PORTABLE stahují aktualizace a ze kterého
-návod nabízí program ke stažení. Musí zůstat **veřejný** (programy stahují bez přihlášení).
+Webová verze programu (počítač, iPhone, Android – i jako ikona na ploše telefonu).
+Běží na **Renderu** jako statická stránka: https://kalkulacka-e-liquidu-web.onrender.com/
+Render ji nasadí sám po každém nahrání souborů do tohoto repozitáře (větev `main`).
 
-V kořeni jsou jen dva soubory: `README.md` a `latest.json`. Programy a ZIP balíčky patří do **Releases**.
+**Novinky 2.9.3:** přepracovaný Nákupní seznam (editovatelné množství „Koupit“ s okamžitým
+přepočtem ceny, výběr řádků, Sdílet/Export i „Nakoupeno / odebrat“ jen pro vybrané, souhrn za
+vybrané, pamatování množství), kalkulačka (Vyčistit i Naplnit lahvičku), větší pilulky v kalendáři
+a kurz ČNB nad volbou jazyka. Starší verze: VG/PG jako samostatný typ, rozbalovátka s ikonami,
+řešení konfliktu synchronizace přímo v aplikaci.
 
-- `latest.json` – nejnovější verze: číslo, datum, popis změn v 6 jazycích, odkazy na aktualizační balíčky
-  (`packages`) a na kompletní soubory ke stažení (`downloads`). Vytváří ho sestavení (`release/latest.json`), ručně se neupravuje.
-- **Releases** – každé vydání (značka `v2.7.1`, `v2.8`, …) obsahuje čtyři soubory ze složky `release`:
+Repozitář je **soukromý**. Neobsahuje žádná hesla ani tajné klíče – ty jsou jen v nastavení API na Renderu.
 
-| Soubor | K čemu |
+## Co v repozitáři je
+
+| Soubor | Účel |
 |---|---|
-| `KalkulackaELiquidu_<verze>_WINDOWS.zip` | aktualizace instalované verze (EXE) |
-| `KalkulackaELiquidu_<verze>_PORTABLE.zip` | aktualizace verze PORTABLE |
-| `KalkulackaELiquidu_<verze>_Setup.exe` | kompletní instalace pro nové uživatele (tlačítko v návodu) |
-| `KalkulackaELiquidu_<verze>_PORTABLE_kompletni.zip` | kompletní PORTABLE pro nové uživatele (tlačítko v návodu) |
+| `index.html` | stránka aplikace (číslo verze v `?v=…` u souborů zajistí načtení nové verze) |
+| `app.js`, `style.css` | rozhraní – **stejné jako v programu pro Windows** (kopíruje je nástroj `tools/sync_shared.py` z projektu desktop) |
+| `web.css` | úpravy jen pro web a mobil (rozložení na telefonu) |
+| `mobile-bridge.js` | výpočty a data v prohlížeči (stejné výsledky jako program pro Windows) |
+| `sw.js` | offline mezipaměť; při nové verzi se mění název `CACHE` |
+| `manifest.webmanifest` | ikona a název pro „Přidat na plochu“ |
+| `img/` | obrázky (všechny se používají; `login-reference-clean.png` je webová varianta bez tlačítka lokálního režimu) |
 
-## Postup vydání nové verze
+## Nová verze
 
-1. V projektu desktop upravte `version.json` a `release_notes.json`.
-2. Spusťte `build_setup.bat` a potom `build_portable.bat`. Ve složce `release` vzniknou 4 soubory výše a `latest.json`.
-3. GitHub → tento repozitář → **Releases → Draft a new release**:
-   - **Choose a tag** → napište `v<verze>` (např. `v2.7.1`) → **Create new tag**,
-   - název `Verze <verze>`,
-   - do pole „Attach binaries“ přetáhněte všechny 4 soubory,
-   - **Publish release**.
-4. Teprve potom nahrajte `release/latest.json` do kořene repozitáře (nahradí starý).
-   Pořadí je důležité: když `latest.json` ukazuje na vydání, které ještě neexistuje, stažení selže.
+1. V projektu desktop spusťte `python tools/sync_shared.py <cesta k tomuto repozitáři>` – zkopíruje `app.js`, `style.css` a obrázky.
+2. Zvyšte verzi v `index.html` (`?v=…`), v `mobile-bridge.js` (`VERSION`) a v `sw.js` (`CACHE`).
+3. Nahrajte změněné soubory. Soubory, které verze označí ke smazání, smažte.
+4. Po nasazení otevřete stránku a obnovte ji (Ctrl+F5); v O programu musí být nová verze.
 
-Programy kontrolují velikost a kontrolní součet SHA-256 z `latest.json` – soubory ve vydání proto po
-zveřejnění neměňte. Návod (kapitola Co je nového a sekce Stáhnout pro Windows) čte údaje ze stejného `latest.json`.
+## Nemazat
 
-Nemazat: starší vydání v Releases můžete ponechat (nevadí), soubor `latest.json` vždy jen nahraďte.
+`index.html`, `app.js`, `style.css`, `web.css`, `mobile-bridge.js`, `sw.js`, `manifest.webmanifest`, `img/`.
+Ověřovací odkazy z e-mailů vedou na tuto stránku (`/?lang=cs&src=…#verify=…`) – stránka je musí umět zpracovat.
+Parametr `src` (od 2.7.2) říká, odkud uživatel ověření spustil: `exe`, `portable` a `app` (web na ploše telefonu)
+dostanou jen krátké potvrzení „vraťte se do aplikace“, `web` potvrzení v přihlašovacím okně.
+
+Od 2.7.2 ukáže otevřená stránka po nasazení nové verze nahoře pruh „Je dostupná nová verze – Načíst“
+(stránka se na novou verzi ptá při návratu do aplikace a každých 30 minut).
+
+Kontakt: kalkulacka.eliquidu@seznam.cz
