@@ -1,40 +1,40 @@
 {
   "app": "KalkulackaELiquidu",
-  "version": "2.9",
-  "date": "2026-12-15",
+  "version": "2.9.1",
+  "date": "2026-12-16",
   "min_version": "2.8.1",
   "notes": {
-    "cs": "• Zabezpečení proti zkopírování a úpravám programu.\n• Kód webu i aplikace je zatemněný (nečitelný).\n• Program pro Windows je přeložený do strojového kódu.\n• Vzhled je zašifrovaný a načítá se jen z paměti.\n• Při spuštění se kontroluje neporušenost – změněný program se jen odmítne spustit.\n• Doplněno právní upozornění o autorských právech.\n• Všechny funkce a výpočty zůstávají beze změny.",
-    "en": "• Protection against copying and tampering with the program.\n• Web and app code is obfuscated (unreadable).\n• The Windows program is compiled to machine code.\n• The interface is encrypted and loaded only from memory.\n• Integrity is checked at startup – a modified program simply refuses to start.\n• A copyright notice has been added.\n• All features and calculations stay the same.",
-    "de": "• Schutz vor Kopieren und Manipulation des Programms.\n• Web- und App-Code ist verschleiert (unlesbar).\n• Das Windows-Programm ist in Maschinencode übersetzt.\n• Die Oberfläche ist verschlüsselt und wird nur aus dem Speicher geladen.\n• Beim Start wird die Integrität geprüft – ein verändertes Programm startet einfach nicht.\n• Ein Urheberrechtshinweis wurde hinzugefügt.\n• Alle Funktionen und Berechnungen bleiben unverändert.",
-    "fr": "• Protection contre la copie et la modification du programme.\n• Le code web et application est obfusqué (illisible).\n• Le programme Windows est compilé en code machine.\n• L’interface est chiffrée et chargée uniquement depuis la mémoire.\n• L’intégrité est vérifiée au démarrage – un programme modifié refuse simplement de démarrer.\n• Une mention de droits d’auteur a été ajoutée.\n• Toutes les fonctions et tous les calculs restent identiques.",
-    "pl": "• Ochrona przed kopiowaniem i modyfikacją programu.\n• Kod strony i aplikacji jest zaciemniony (nieczytelny).\n• Program dla Windows jest skompilowany do kodu maszynowego.\n• Interfejs jest zaszyfrowany i wczytywany tylko z pamięci.\n• Przy starcie sprawdzana jest integralność – zmieniony program po prostu się nie uruchomi.\n• Dodano informację o prawach autorskich.\n• Wszystkie funkcje i obliczenia pozostają bez zmian.",
-    "es": "• Protección contra la copia y la manipulación del programa.\n• El código web y de la aplicación está ofuscado (ilegible).\n• El programa para Windows está compilado a código máquina.\n• La interfaz está cifrada y se carga solo desde la memoria.\n• Se comprueba la integridad al iniciar: un programa modificado simplemente no se inicia.\n• Se ha añadido un aviso de derechos de autor.\n• Todas las funciones y cálculos permanecen igual."
+    "cs": "• Nová rubrika Nákupní seznam synchronizovaná mezi zařízeními – nachystáte na počítači, nakoupíte přes mobil.\n• Ve skladu přibyl u každé položky košík pro přidání do nákupního seznamu.\n• Kalkulačka automaticky načítá i booster a aroma; cena za ml je všude na 2 desetinná místa.\n• Historie a kalendář jsou nově graficky zpracované.\n• Sjednocené barvy potvrzovacích oken (mazání červeně, obnovení zeleně).\n• QR kód na návod v okně O programu.\n• Řada drobných oprav zobrazení a překladů.",
+    "en": "• New Shopping list section synchronized across devices – prepare it on your computer, buy on your phone.\n• Each stock item now has a cart to add it to the shopping list.\n• The calculator now auto-selects booster and flavor; price per ml is shown with 2 decimals everywhere.\n• History and calendar are now graphical.\n• Unified confirmation dialog colors (delete in red, restore in green).\n• A QR code to the manual in the About window.\n• Many small display and translation fixes.",
+    "de": "• Neuer Bereich Einkaufsliste, zwischen Geräten synchronisiert – am Computer vorbereiten, per Telefon einkaufen.\n• Jeder Lagerartikel hat jetzt einen Warenkorb zum Hinzufügen zur Einkaufsliste.\n• Der Rechner wählt Booster und Aroma automatisch; Preis pro ml überall mit 2 Dezimalstellen.\n• Verlauf und Kalender sind jetzt grafisch.\n• Einheitliche Farben der Bestätigungsfenster (Löschen rot, Wiederherstellen grün).\n• Ein QR-Code zur Anleitung im Fenster Über.\n• Viele kleine Darstellungs- und Übersetzungskorrekturen.",
+    "fr": "• Nouvelle section Liste de courses synchronisée entre les appareils – préparez-la sur l’ordinateur, achetez sur le téléphone.\n• Chaque article du stock dispose désormais d’un panier pour l’ajouter à la liste.\n• Le calculateur sélectionne automatiquement le booster et l’arôme ; prix par ml partout avec 2 décimales.\n• L’historique et le calendrier sont désormais graphiques.\n• Couleurs unifiées des fenêtres de confirmation (suppression en rouge, restauration en vert).\n• Un QR code vers le manuel dans la fenêtre À propos.\n• De nombreuses petites corrections d’affichage et de traduction.",
+    "pl": "• Nowa sekcja Lista zakupów synchronizowana między urządzeniami – przygotujesz na komputerze, kupisz przez telefon.\n• Każda pozycja magazynu ma teraz koszyk do dodania do listy zakupów.\n• Kalkulator automatycznie wybiera booster i aromat; cena za ml wszędzie z 2 miejscami po przecinku.\n• Historia i kalendarz są teraz graficzne.\n• Ujednolicone kolory okien potwierdzeń (usuwanie na czerwono, przywracanie na zielono).\n• Kod QR do instrukcji w oknie O programie.\n• Wiele drobnych poprawek wyświetlania i tłumaczeń.",
+    "es": "• Nueva sección Lista de la compra sincronizada entre dispositivos: prepárala en el ordenador, compra desde el móvil.\n• Cada artículo del almacén tiene ahora un carrito para añadirlo a la lista.\n• La calculadora selecciona automáticamente el booster y el aroma; precio por ml con 2 decimales en todas partes.\n• El historial y el calendario ahora son gráficos.\n• Colores unificados en las ventanas de confirmación (eliminar en rojo, restaurar en verde).\n• Un código QR al manual en la ventana Acerca de.\n• Muchas pequeñas correcciones visuales y de traducción."
   },
   "packages": {
     "exe": {
-      "name": "KalkulackaELiquidu_2.9_WINDOWS.zip",
-      "size": 27839093,
-      "sha256": "e1577224458abc26fd253c6ba1bf68ac9a4b9ac4f8778dc43daf9e034bc9eadb",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_WINDOWS.zip"
+      "name": "KalkulackaELiquidu_2.9.1_WINDOWS.zip",
+      "size": 27885623,
+      "sha256": "ac25221325c732adabe86216077f7baa3fed9e40713e8809a0165bfe4dcd6f44",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_WINDOWS.zip"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.9_PORTABLE.zip",
-      "size": 27840865,
-      "sha256": "0ec8529d4c95b48ba96ff8cff31db2be35123bf72545648529013afa52da5d1a",
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_PORTABLE.zip"
+      "name": "KalkulackaELiquidu_2.9.1_PORTABLE.zip",
+      "size": 27887404,
+      "sha256": "cbe209ef0362f3b1d4091c585dab4e70444bffdba6059ff71f50ac695b72a752",
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
-      "name": "KalkulackaELiquidu_2.9_Setup.exe",
-      "size": 43852935,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_Setup.exe"
+      "name": "KalkulackaELiquidu_2.9.1_Setup.exe",
+      "size": 43899762,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_Setup.exe"
     },
     "portable": {
-      "name": "KalkulackaELiquidu_2.9_PORTABLE_kompletni.zip",
-      "size": 28291237,
-      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9/KalkulackaELiquidu_2.9_PORTABLE_kompletni.zip"
+      "name": "KalkulackaELiquidu_2.9.1_PORTABLE_kompletni.zip",
+      "size": 28338223,
+      "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.1/KalkulackaELiquidu_2.9.1_PORTABLE_kompletni.zip"
     }
   }
 }
