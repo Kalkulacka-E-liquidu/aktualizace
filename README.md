@@ -1,14 +1,15 @@
-# WEB – Kalkulačka E-liquidů 2.9.3
+# WEB – Kalkulačka E-liquidů 2.9.4
 
 Webová verze programu (počítač, iPhone, Android – i jako ikona na ploše telefonu).
 Běží na **Renderu** jako statická stránka: https://kalkulacka-e-liquidu-web.onrender.com/
 Render ji nasadí sám po každém nahrání souborů do tohoto repozitáře (větev `main`).
 
-**Novinky 2.9.3:** přepracovaný Nákupní seznam (editovatelné množství „Koupit“ s okamžitým
-přepočtem ceny, výběr řádků, Sdílet/Export i „Nakoupeno / odebrat“ jen pro vybrané, souhrn za
-vybrané, pamatování množství), kalkulačka (Vyčistit i Naplnit lahvičku), větší pilulky v kalendáři
-a kurz ČNB nad volbou jazyka. Starší verze: VG/PG jako samostatný typ, rozbalovátka s ikonami,
-řešení konfliktu synchronizace přímo v aplikaci.
+**Novinky 2.9.4:** nové rozložení kalkulačky Samostatné VG + PG (karty jen s výběrem a společné
+fialové pole Objem báze + Cílový poměr), více aromat v jedné receptuře (až 5, každé s vlastním
+procentem, nejdelší zrání), množství ve skladu i doba zrání v nabídce boosteru a aromat, ikonky
+aromat v recepturách, limit v Nákupním seznamu (celé ml, max 10 000), ověření věku 18+ při
+registraci i v lokálním režimu a nové právní upozornění v O programu. Starší verze: přepracovaný
+Nákupní seznam, VG/PG jako samostatný typ, řešení konfliktu synchronizace přímo v aplikaci.
 
 Repozitář je **soukromý**. Neobsahuje žádná hesla ani tajné klíče – ty jsou jen v nastavení API na Renderu.
 
