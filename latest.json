@@ -14,26 +14,26 @@
   "packages": {
     "exe": {
       "name": "KalkulackaELiquidu_2.9.5_WINDOWS.zip",
-      "size": 28015094,
-      "sha256": "d85ca483622fc142811f323ffaa486246b16002b9b44b511ba41b123c7dc9d70",
+      "size": 28018040,
+      "sha256": "4f427ec770ffc28d4b29fec8a6515502e1b0ee022ab49f63bb108e9504a2a41a",
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.5/KalkulackaELiquidu_2.9.5_WINDOWS.zip"
     },
     "portable": {
       "name": "KalkulackaELiquidu_2.9.5_PORTABLE.zip",
-      "size": 28016878,
-      "sha256": "e8c6ee67f6e62e3de4d6884d227fe642add8fbd7b5997fe6d05a7d8b0878adb2",
+      "size": 28019823,
+      "sha256": "d5f1d08f42d5fa27c02f83a3d31a3b93912f2a1c2bdf098a7a139e34984cfa94",
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.5/KalkulackaELiquidu_2.9.5_PORTABLE.zip"
     }
   },
   "downloads": {
     "setup": {
       "name": "KalkulackaELiquidu_2.9.5_Setup.exe",
-      "size": 44028514,
+      "size": 44031743,
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.5/KalkulackaELiquidu_2.9.5_Setup.exe"
     },
     "portable": {
       "name": "KalkulackaELiquidu_2.9.5_PORTABLE_kompletni.zip",
-      "size": 28466611,
+      "size": 28469567,
       "url": "https://github.com/Kalkulacka-E-liquidu/aktualizace/releases/download/v2.9.5/KalkulackaELiquidu_2.9.5_PORTABLE_kompletni.zip"
     }
   }
