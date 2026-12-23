@@ -1,15 +1,14 @@
-# WEB – Kalkulačka E-liquidů 2.9.4
+# WEB – Kalkulačka E-liquidů 2.9.5
 
 Webová verze programu (počítač, iPhone, Android – i jako ikona na ploše telefonu).
 Běží na **Renderu** jako statická stránka: https://kalkulacka-e-liquidu-web.onrender.com/
 Render ji nasadí sám po každém nahrání souborů do tohoto repozitáře (větev `main`).
 
-**Novinky 2.9.4:** nové rozložení kalkulačky Samostatné VG + PG (karty jen s výběrem a společné
-fialové pole Objem báze + Cílový poměr), více aromat v jedné receptuře (až 5, každé s vlastním
-procentem, nejdelší zrání), množství ve skladu i doba zrání v nabídce boosteru a aromat, ikonky
-aromat v recepturách, limit v Nákupním seznamu (celé ml, max 10 000), ověření věku 18+ při
-registraci i v lokálním režimu a nové právní upozornění v O programu. Starší verze: přepracovaný
-Nákupní seznam, VG/PG jako samostatný typ, řešení konfliktu synchronizace přímo v aplikaci.
+**Novinky 2.9.5:** nová volba „Bez nikotinu“ v kalkulačce (skryje pole cílového nikotinu),
+oprava synchronizace serveru (formát 5) pro více aromat, panel Aromata má zpět číslo „04 · Aroma“,
+tmavé pozadí aromatových polí, modrý okraj předmíchané báze, jasná hláška při součtu aromat nad
+100 %, oprava velikosti ikonky v recepturách a oprava překladů věkové brány/registrace. Starší
+verze 2.9.4: více aromat (až 5), nové rozložení Samostatné VG + PG, ověření věku 18+.
 
 Repozitář je **soukromý**. Neobsahuje žádná hesla ani tajné klíče – ty jsou jen v nastavení API na Renderu.
 
